@@ -1,0 +1,1 @@
+Our very beautiful Commitiquette wiki footer
